@@ -1,4 +1,4 @@
-# calamares-devel-package
+# calamares-devel-package [![Maintenance](https://img.shields.io/maintenance/yes/2027.svg)]()
 
 Package builder repo for calamares installer
 
